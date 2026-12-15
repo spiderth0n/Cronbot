@@ -1,0 +1,27 @@
+# Cronbot jobs. Types: http, watch, rss, backup. See README.md for every option.
+jobs:
+  - name: example-uptime
+    type: http
+    description: Uptime check for example.com
+    every: 15m
+    url: https://example.com
+    expect_status: 200
+    contains: Example Domain
+  - name: example-page-watch
+    type: watch
+    description: Watch the page title of example.com for changes
+    every: 1h
+    url: https://example.com
+    selector: title
+  - name: github-blog-digest
+    type: rss
+    description: Latest posts from the GitHub blog
+    every: 6h
+    url: https://github.blog/feed/
+    limit: 10
+  - name: repo-metadata-backup
+    type: backup
+    description: Daily JSON snapshot of this repo's public metadata
+    every: 1d
+    url: https://api.github.com/repos/spiderth0n/Cronbot
+    keep: 7

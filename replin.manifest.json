@@ -1,0 +1,102 @@
+{
+  "name": "cronbot",
+  "version": "0.1.0",
+  "description": "Scheduled robot: manage and run uptime, page-watch, RSS digest and JSON backup jobs.",
+  "transport": "stdio",
+  "command": "python",
+  "args": [
+    "-m",
+    "cronbot",
+    "mcp"
+  ],
+  "env": {
+    "CRONBOT_JOBS": "jobs.yaml",
+    "CRONBOT_DATA": "data"
+  },
+  "tools": [
+    {
+      "name": "list_jobs",
+      "description": "List configured Cronbot jobs with their schedule and last result.",
+      "parameters": []
+    },
+    {
+      "name": "add_job",
+      "description": "Add a job to jobs.yaml (types: http, watch, rss, backup).",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "description": "Unique job id (lowercase, digits, - and _).",
+          "required": true
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "description": "http | watch | rss | backup",
+          "required": true
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "description": "http(s) URL to check, watch, read or back up.",
+          "required": true
+        },
+        {
+          "name": "every",
+          "type": "string",
+          "description": "Interval such as 15m, 1h or 1d.",
+          "required": false,
+          "default": "1h"
+        },
+        {
+          "name": "selector",
+          "type": "string",
+          "description": "watch: CSS selector.",
+          "required": false
+        },
+        {
+          "name": "regex",
+          "type": "string",
+          "description": "watch: regex (group 1 or whole match).",
+          "required": false
+        },
+        {
+          "name": "contains",
+          "type": "string",
+          "description": "http: text the body must contain.",
+          "required": false
+        },
+        {
+          "name": "replace",
+          "type": "boolean",
+          "description": "Overwrite an existing job with the same name.",
+          "required": false,
+          "default": false
+        }
+      ]
+    },
+    {
+      "name": "run_job",
+      "description": "Run one job now, record its result and refresh status.json.",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "description": "Job name.",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "get_status",
+      "description": "Return totals and per-job state, last run and summary.",
+      "parameters": []
+    }
+  ],
+  "permissions": [
+    "network",
+    "filesystem"
+  ],
+  "models": [],
+  "size_mb": 1
+}

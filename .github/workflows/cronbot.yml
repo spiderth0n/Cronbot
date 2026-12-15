@@ -1,0 +1,55 @@
+name: cronbot
+# Runs due jobs on a schedule, commits results to data/, and publishes the dashboard to GitHub Pages.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run every job now, ignoring schedules"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [jobs.yaml, "src/cronbot/dashboard/**"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: cronbot
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install .
+      - name: Run jobs
+        run: cronbot run ${{ inputs.force && '--all' || '' }}
+      - name: Commit results
+        run: |
+          git config user.name "cronbot[bot]"
+          git config user.email "cronbot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no result changes"
+          else
+            git commit -m "chore(data): update results"
+            git pull --rebase
+            git push
+          fi
+      - name: Build dashboard
+        run: cronbot site --out site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
