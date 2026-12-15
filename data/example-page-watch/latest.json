@@ -1,0 +1,14 @@
+{
+  "job": "example-page-watch",
+  "type": "watch",
+  "ok": true,
+  "at": "2026-12-15T18:03:20Z",
+  "duration_ms": 155,
+  "summary": "Baseline: 'Example Domain'",
+  "changed": false,
+  "error": null,
+  "details": {
+    "value": "Example Domain",
+    "previous": null
+  }
+}

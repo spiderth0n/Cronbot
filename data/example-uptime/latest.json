@@ -1,0 +1,14 @@
+{
+  "job": "example-uptime",
+  "type": "http",
+  "ok": true,
+  "at": "2026-12-15T18:03:20Z",
+  "duration_ms": 125,
+  "summary": "HTTP 200 in 125 ms",
+  "changed": false,
+  "error": null,
+  "details": {
+    "status": 200,
+    "latency_ms": 125
+  }
+}

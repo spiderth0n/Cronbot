@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-15T18:03:20Z",
+  "totals": {
+    "total": 4,
+    "ok": 4,
+    "fail": 0,
+    "pending": 0,
+    "disabled": 0
+  },
+  "jobs": [
+    {
+      "name": "example-uptime",
+      "type": "http",
+      "description": "Uptime check for example.com",
+      "url": "https://example.com",
+      "every": "15m",
+      "enabled": true,
+      "state": "ok",
+      "last_run": "2026-12-15T18:03:20Z",
+      "duration_ms": 125,
+      "summary": "HTTP 200 in 125 ms",
+      "changed": false,
+      "error": null,
+      "consecutive_failures": 0,
+      "history": [
+        {
+          "at": "2026-12-15T18:03:20Z",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "example-page-watch",
+      "type": "watch",
+      "description": "Watch the page title of example.com for changes",
+      "url": "https://example.com",
+      "every": "1h",
+      "enabled": true,
+      "state": "ok",
+      "last_run": "2026-12-15T18:03:20Z",
+      "duration_ms": 155,
+      "summary": "Baseline: 'Example Domain'",
+      "changed": false,
+      "error": null,
+      "consecutive_failures": 0,
+      "history": [
+        {
+          "at": "2026-12-15T18:03:20Z",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "github-blog-digest",
+      "type": "rss",
+      "description": "Latest posts from the GitHub blog",
+      "url": "https://github.blog/feed/",
+      "every": "6h",
+      "enabled": true,
+      "state": "ok",
+      "last_run": "2026-12-15T18:03:20Z",
+      "duration_ms": 210,
+      "summary": "10 new of 10 items",
+      "changed": true,
+      "error": null,
+      "consecutive_failures": 0,
+      "history": [
+        {
+          "at": "2026-12-15T18:03:20Z",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "repo-metadata-backup",
+      "type": "backup",
+      "description": "Daily JSON snapshot of this repo's public metadata",
+      "url": "https://api.github.com/repos/spiderth0n/Cronbot",
+      "every": "1d",
+      "enabled": true,
+      "state": "ok",
+      "last_run": "2026-12-15T18:03:20Z",
+      "duration_ms": 217,
+      "summary": "Saved new snapshot (1 kept)",
+      "changed": true,
+      "error": null,
+      "consecutive_failures": 0,
+      "history": [
+        {
+          "at": "2026-12-15T18:03:20Z",
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

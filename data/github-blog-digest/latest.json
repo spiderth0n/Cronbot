@@ -1,0 +1,14 @@
+{
+  "job": "github-blog-digest",
+  "type": "rss",
+  "ok": true,
+  "at": "2026-12-15T18:03:20Z",
+  "duration_ms": 210,
+  "summary": "10 new of 10 items",
+  "changed": true,
+  "error": null,
+  "details": {
+    "new": 10,
+    "items": 10
+  }
+}
