@@ -2,13 +2,13 @@
   "job": "example-page-watch",
   "type": "watch",
   "ok": true,
-  "at": "2026-12-15T18:03:20Z",
-  "duration_ms": 155,
-  "summary": "Baseline: 'Example Domain'",
+  "at": "2026-12-16T08:29:51Z",
+  "duration_ms": 38,
+  "summary": "Unchanged: 'Example Domain'",
   "changed": false,
   "error": null,
   "details": {
     "value": "Example Domain",
-    "previous": null
+    "previous": "Example Domain"
   }
 }
