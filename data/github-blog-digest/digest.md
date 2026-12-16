@@ -1,7 +1,8 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-16T08:29:51Z - 0 new of 10_
+_Generated 2026-12-16T19:04:44Z - 1 new of 10_
 
+- **NEW** [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) (Wed, 16 Dec 2026 17:31:44 +0000)
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) (Tue, 15 Dec 2026 16:00:00 +0000)
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) (Thu, 10 Dec 2026 22:01:44 +0000)
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) (Thu, 10 Dec 2026 01:36:41 +0000)
@@ -11,4 +12,3 @@ _Generated 2026-12-16T08:29:51Z - 0 new of 10_
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) (Mon, 07 Dec 2026 16:54:29 +0000)
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) (Wed, 02 Dec 2026 18:30:34 +0000)
 - [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) (Mon, 30 Nov 2026 17:30:00 +0000)
-- [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/) (Mon, 30 Nov 2026 16:00:00 +0000)
