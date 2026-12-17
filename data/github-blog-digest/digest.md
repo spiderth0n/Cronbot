@@ -1,6 +1,6 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-17T13:48:33Z - 0 new of 10_
+_Generated 2026-12-17T22:31:53Z - 0 new of 10_
 
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) (Wed, 16 Dec 2026 17:31:44 +0000)
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) (Tue, 15 Dec 2026 16:00:00 +0000)
