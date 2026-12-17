@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T06:44:49Z",
+  "generated_at": "2026-12-17T13:48:33Z",
   "totals": {
     "total": 4,
     "ok": 4,
@@ -17,9 +17,9 @@
       "every": "15m",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-17T06:44:49Z",
-      "duration_ms": 64,
-      "summary": "HTTP 200 in 63 ms",
+      "last_run": "2026-12-17T13:48:33Z",
+      "duration_ms": 38,
+      "summary": "HTTP 200 in 37 ms",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
@@ -43,6 +43,10 @@
         {
           "at": "2026-12-17T06:44:49Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-17T13:48:33Z",
+          "ok": true
         }
       ]
     },
@@ -54,8 +58,8 @@
       "every": "1h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-17T06:44:49Z",
-      "duration_ms": 36,
+      "last_run": "2026-12-17T13:48:33Z",
+      "duration_ms": 28,
       "summary": "Unchanged: 'Example Domain'",
       "changed": false,
       "error": null,
@@ -80,6 +84,10 @@
         {
           "at": "2026-12-17T06:44:49Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-17T13:48:33Z",
+          "ok": true
         }
       ]
     },
@@ -91,8 +99,8 @@
       "every": "6h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-17T06:44:49Z",
-      "duration_ms": 200,
+      "last_run": "2026-12-17T13:48:33Z",
+      "duration_ms": 99,
       "summary": "0 new of 10 items",
       "changed": false,
       "error": null,
@@ -112,6 +120,10 @@
         },
         {
           "at": "2026-12-17T06:44:49Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-17T13:48:33Z",
           "ok": true
         }
       ]
