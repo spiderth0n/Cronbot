@@ -1,8 +1,8 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-16T19:04:44Z - 1 new of 10_
+_Generated 2026-12-17T06:44:49Z - 0 new of 10_
 
-- **NEW** [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) (Wed, 16 Dec 2026 17:31:44 +0000)
+- [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) (Wed, 16 Dec 2026 17:31:44 +0000)
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) (Tue, 15 Dec 2026 16:00:00 +0000)
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) (Thu, 10 Dec 2026 22:01:44 +0000)
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) (Thu, 10 Dec 2026 01:36:41 +0000)
