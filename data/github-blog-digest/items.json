@@ -1,5 +1,17 @@
 [
   {
+    "title": "Highlights from Git 2.98",
+    "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "published": "Mon, 21 Dec 2026 17:30:16 +0000",
+    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nThe post Highlights from Git 2.98 appeared first on The GitHub Blog."
+  },
+  {
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "published": "Mon, 21 Dec 2026 16:00:00 +0000",
+    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog."
+  },
+  {
     "title": "Adding custom CodeQL queries to Code Scanning",
     "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
     "published": "Fri, 18 Dec 2026 16:00:00 +0000",
@@ -46,17 +58,5 @@
     "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
     "published": "Wed, 09 Dec 2026 17:01:50 +0000",
     "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared f"
-  },
-  {
-    "title": "Secure your repository in two minutes with gh secure",
-    "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-    "published": "Tue, 08 Dec 2026 20:06:26 +0000",
-    "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.\nThe post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog."
-  },
-  {
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "published": "Mon, 07 Dec 2026 16:54:29 +0000",
-    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appear"
   }
 ]
