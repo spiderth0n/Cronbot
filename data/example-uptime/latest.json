@@ -2,13 +2,13 @@
   "job": "example-uptime",
   "type": "http",
   "ok": true,
-  "at": "2026-12-20T23:59:57Z",
-  "duration_ms": 29,
-  "summary": "HTTP 200 in 28 ms",
+  "at": "2026-12-21T04:24:33Z",
+  "duration_ms": 27,
+  "summary": "HTTP 200 in 27 ms",
   "changed": false,
   "error": null,
   "details": {
     "status": 200,
-    "latency_ms": 28
+    "latency_ms": 27
   }
 }
