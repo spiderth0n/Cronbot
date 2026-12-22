@@ -2,13 +2,13 @@
   "job": "github-blog-digest",
   "type": "rss",
   "ok": true,
-  "at": "2026-12-22T09:32:06Z",
-  "duration_ms": 132,
-  "summary": "0 new of 10 items",
-  "changed": false,
+  "at": "2026-12-22T17:14:10Z",
+  "duration_ms": 190,
+  "summary": "1 new of 10 items",
+  "changed": true,
   "error": null,
   "details": {
-    "new": 0,
+    "new": 1,
     "items": 10
   }
 }
