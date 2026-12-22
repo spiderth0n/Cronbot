@@ -1,9 +1,9 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-21T21:01:45Z - 2 new of 10_
+_Generated 2026-12-22T09:32:06Z - 0 new of 10_
 
-- **NEW** [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (Mon, 21 Dec 2026 17:30:16 +0000)
-- **NEW** [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (Mon, 21 Dec 2026 16:00:00 +0000)
+- [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (Mon, 21 Dec 2026 17:30:16 +0000)
+- [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (Mon, 21 Dec 2026 16:00:00 +0000)
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) (Fri, 18 Dec 2026 16:00:00 +0000)
 - [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) (Thu, 17 Dec 2026 23:34:10 +0000)
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) (Wed, 16 Dec 2026 17:31:44 +0000)
