@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T07:59:15Z",
+  "generated_at": "2026-12-23T15:31:42Z",
   "totals": {
     "total": 4,
     "ok": 4,
@@ -17,17 +17,13 @@
       "every": "15m",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-23T07:59:15Z",
-      "duration_ms": 42,
-      "summary": "HTTP 200 in 42 ms",
+      "last_run": "2026-12-23T15:31:42Z",
+      "duration_ms": 27,
+      "summary": "HTTP 200 in 27 ms",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-18T13:52:43Z",
-          "ok": true
-        },
         {
           "at": "2026-12-18T18:29:54Z",
           "ok": true
@@ -118,6 +114,10 @@
         },
         {
           "at": "2026-12-23T07:59:15Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-23T15:31:42Z",
           "ok": true
         }
       ]
@@ -130,17 +130,13 @@
       "every": "1h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-23T07:59:15Z",
-      "duration_ms": 59,
+      "last_run": "2026-12-23T15:31:42Z",
+      "duration_ms": 22,
       "summary": "Unchanged: 'Example Domain'",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-18T13:52:43Z",
-          "ok": true
-        },
         {
           "at": "2026-12-18T18:29:54Z",
           "ok": true
@@ -232,6 +228,10 @@
         {
           "at": "2026-12-23T07:59:15Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-23T15:31:42Z",
+          "ok": true
         }
       ]
     },
@@ -243,8 +243,8 @@
       "every": "6h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-23T07:59:15Z",
-      "duration_ms": 147,
+      "last_run": "2026-12-23T15:31:42Z",
+      "duration_ms": 120,
       "summary": "0 new of 10 items",
       "changed": false,
       "error": null,
@@ -337,6 +337,10 @@
         {
           "at": "2026-12-23T07:59:15Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-23T15:31:42Z",
+          "ok": true
         }
       ]
     },
@@ -348,8 +352,8 @@
       "every": "1d",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-22T09:32:06Z",
-      "duration_ms": 198,
+      "last_run": "2026-12-23T15:31:42Z",
+      "duration_ms": 172,
       "summary": "Saved new snapshot (7 kept)",
       "changed": true,
       "error": null,
@@ -381,6 +385,10 @@
         },
         {
           "at": "2026-12-22T09:32:06Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-23T15:31:42Z",
           "ok": true
         }
       ]
