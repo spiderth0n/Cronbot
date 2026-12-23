@@ -1,8 +1,8 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-22T17:14:10Z - 1 new of 10_
+_Generated 2026-12-23T01:55:00Z - 0 new of 10_
 
-- **NEW** [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (Tue, 22 Dec 2026 16:00:00 +0000)
+- [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (Tue, 22 Dec 2026 16:00:00 +0000)
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (Mon, 21 Dec 2026 17:30:16 +0000)
 - [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (Mon, 21 Dec 2026 16:00:00 +0000)
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) (Fri, 18 Dec 2026 16:00:00 +0000)
