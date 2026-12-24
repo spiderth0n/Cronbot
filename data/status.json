@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T14:48:17Z",
+  "generated_at": "2026-12-24T20:22:06Z",
   "totals": {
     "total": 4,
     "ok": 4,
@@ -17,17 +17,13 @@
       "every": "15m",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-24T14:48:17Z",
-      "duration_ms": 53,
-      "summary": "HTTP 200 in 53 ms",
+      "last_run": "2026-12-24T20:22:06Z",
+      "duration_ms": 34,
+      "summary": "HTTP 200 in 33 ms",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-19T12:46:14Z",
-          "ok": true
-        },
         {
           "at": "2026-12-19T17:23:54Z",
           "ok": true
@@ -118,6 +114,10 @@
         },
         {
           "at": "2026-12-24T14:48:17Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-24T20:22:06Z",
           "ok": true
         }
       ]
@@ -130,17 +130,13 @@
       "every": "1h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-24T14:48:17Z",
-      "duration_ms": 58,
+      "last_run": "2026-12-24T20:22:06Z",
+      "duration_ms": 27,
       "summary": "Unchanged: 'Example Domain'",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-19T12:46:14Z",
-          "ok": true
-        },
         {
           "at": "2026-12-19T17:23:54Z",
           "ok": true
@@ -231,6 +227,10 @@
         },
         {
           "at": "2026-12-24T14:48:17Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-24T20:22:06Z",
           "ok": true
         }
       ]
@@ -356,8 +356,8 @@
       "every": "1d",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-23T15:31:42Z",
-      "duration_ms": 172,
+      "last_run": "2026-12-24T20:22:06Z",
+      "duration_ms": 300,
       "summary": "Saved new snapshot (7 kept)",
       "changed": true,
       "error": null,
@@ -393,6 +393,10 @@
         },
         {
           "at": "2026-12-23T15:31:42Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-24T20:22:06Z",
           "ok": true
         }
       ]
