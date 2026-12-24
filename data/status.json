@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T07:01:52Z",
+  "generated_at": "2026-12-24T14:48:17Z",
   "totals": {
     "total": 4,
     "ok": 4,
@@ -17,17 +17,13 @@
       "every": "15m",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-24T07:01:52Z",
-      "duration_ms": 36,
-      "summary": "HTTP 200 in 36 ms",
+      "last_run": "2026-12-24T14:48:17Z",
+      "duration_ms": 53,
+      "summary": "HTTP 200 in 53 ms",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-19T06:41:29Z",
-          "ok": true
-        },
         {
           "at": "2026-12-19T12:46:14Z",
           "ok": true
@@ -118,6 +114,10 @@
         },
         {
           "at": "2026-12-24T07:01:52Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-24T14:48:17Z",
           "ok": true
         }
       ]
@@ -130,17 +130,13 @@
       "every": "1h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-24T07:01:52Z",
-      "duration_ms": 30,
+      "last_run": "2026-12-24T14:48:17Z",
+      "duration_ms": 58,
       "summary": "Unchanged: 'Example Domain'",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-19T06:41:29Z",
-          "ok": true
-        },
         {
           "at": "2026-12-19T12:46:14Z",
           "ok": true
@@ -232,6 +228,10 @@
         {
           "at": "2026-12-24T07:01:52Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-24T14:48:17Z",
+          "ok": true
         }
       ]
     },
@@ -243,17 +243,13 @@
       "every": "6h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-24T07:01:52Z",
-      "duration_ms": 95,
+      "last_run": "2026-12-24T14:48:17Z",
+      "duration_ms": 302,
       "summary": "0 new of 10 items",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-16T08:29:51Z",
-          "ok": true
-        },
         {
           "at": "2026-12-16T19:04:44Z",
           "ok": true
@@ -344,6 +340,10 @@
         },
         {
           "at": "2026-12-24T07:01:52Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-24T14:48:17Z",
           "ok": true
         }
       ]
