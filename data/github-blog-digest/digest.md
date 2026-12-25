@@ -1,6 +1,6 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-25T00:26:12Z - 0 new of 10_
+_Generated 2026-12-25T06:39:14Z - 0 new of 10_
 
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (Tue, 22 Dec 2026 16:00:00 +0000)
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (Mon, 21 Dec 2026 17:30:16 +0000)
