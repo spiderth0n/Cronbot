@@ -2,13 +2,13 @@
   "job": "repo-metadata-backup",
   "type": "backup",
   "ok": true,
-  "at": "2026-12-25T23:39:51Z",
-  "duration_ms": 222,
+  "at": "2026-12-26T23:51:33Z",
+  "duration_ms": 271,
   "summary": "Saved new snapshot (7 kept)",
   "changed": true,
   "error": null,
   "details": {
-    "sha256": "5a6e190bb292",
+    "sha256": "5c61ee345e9a",
     "snapshots": 7,
     "bytes": 5764
   }
