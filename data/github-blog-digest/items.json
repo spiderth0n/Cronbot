@@ -1,5 +1,11 @@
 [
   {
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "published": "Mon, 28 Dec 2026 16:00:00 +0000",
+    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
+  },
+  {
     "title": "What if your data analytics agent can learn in between requests?",
     "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
     "published": "Tue, 22 Dec 2026 16:00:00 +0000",
@@ -52,11 +58,5 @@
     "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
     "published": "Thu, 10 Dec 2026 01:36:41 +0000",
     "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog."
-  },
-  {
-    "title": "Creative coding from algoraves to quantum computing",
-    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "published": "Wed, 09 Dec 2026 18:29:37 +0000",
-    "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.\nThe post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog."
   }
 ]

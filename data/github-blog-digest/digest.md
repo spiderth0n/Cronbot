@@ -1,7 +1,8 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-28T08:00:26Z - 0 new of 10_
+_Generated 2026-12-28T18:57:00Z - 1 new of 10_
 
+- **NEW** [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) (Mon, 28 Dec 2026 16:00:00 +0000)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (Tue, 22 Dec 2026 16:00:00 +0000)
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (Mon, 21 Dec 2026 17:30:16 +0000)
 - [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (Mon, 21 Dec 2026 16:00:00 +0000)
@@ -11,4 +12,3 @@ _Generated 2026-12-28T08:00:26Z - 0 new of 10_
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) (Tue, 15 Dec 2026 16:00:00 +0000)
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) (Thu, 10 Dec 2026 22:01:44 +0000)
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) (Thu, 10 Dec 2026 01:36:41 +0000)
-- [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) (Wed, 09 Dec 2026 18:29:37 +0000)
