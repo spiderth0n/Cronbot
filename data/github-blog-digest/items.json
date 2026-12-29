@@ -1,5 +1,11 @@
 [
   {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "published": "Tue, 29 Dec 2026 16:00:00 +0000",
+    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared fi"
+  },
+  {
     "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
     "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
     "published": "Mon, 28 Dec 2026 16:00:00 +0000",
@@ -52,11 +58,5 @@
     "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
     "published": "Thu, 10 Dec 2026 22:01:44 +0000",
     "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.\nThe post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog."
-  },
-  {
-    "title": "GitHub availability report: November 2026",
-    "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-    "published": "Thu, 10 Dec 2026 01:36:41 +0000",
-    "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog."
   }
 ]
