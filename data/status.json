@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T18:57:00Z",
+  "generated_at": "2026-12-29T02:08:49Z",
   "totals": {
     "total": 4,
-    "ok": 4,
-    "fail": 0,
+    "ok": 3,
+    "fail": 1,
     "pending": 0,
     "disabled": 0
   },
@@ -17,17 +17,13 @@
       "every": "15m",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-28T18:57:00Z",
-      "duration_ms": 55,
-      "summary": "HTTP 200 in 55 ms",
+      "last_run": "2026-12-29T02:08:49Z",
+      "duration_ms": 34,
+      "summary": "HTTP 200 in 34 ms",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-23T07:59:15Z",
-          "ok": true
-        },
         {
           "at": "2026-12-23T15:31:42Z",
           "ok": true
@@ -118,6 +114,10 @@
         },
         {
           "at": "2026-12-28T18:57:00Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-29T02:08:49Z",
           "ok": true
         }
       ]
@@ -130,17 +130,13 @@
       "every": "1h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-28T18:57:00Z",
-      "duration_ms": 14,
+      "last_run": "2026-12-29T02:08:49Z",
+      "duration_ms": 29,
       "summary": "Unchanged: 'Example Domain'",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-23T07:59:15Z",
-          "ok": true
-        },
         {
           "at": "2026-12-23T15:31:42Z",
           "ok": true
@@ -232,6 +228,10 @@
         {
           "at": "2026-12-28T18:57:00Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-29T02:08:49Z",
+          "ok": true
         }
       ]
     },
@@ -243,17 +243,13 @@
       "every": "6h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-28T18:57:00Z",
-      "duration_ms": 62,
-      "summary": "1 new of 10 items",
-      "changed": true,
+      "last_run": "2026-12-29T02:08:49Z",
+      "duration_ms": 121,
+      "summary": "0 new of 10 items",
+      "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-20T20:54:29Z",
-          "ok": true
-        },
         {
           "at": "2026-12-21T04:24:33Z",
           "ok": true
@@ -345,6 +341,10 @@
         {
           "at": "2026-12-28T18:57:00Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-29T02:08:49Z",
+          "ok": true
         }
       ]
     },
@@ -355,13 +355,13 @@
       "url": "https://api.github.com/repos/spiderth0n/Cronbot",
       "every": "1d",
       "enabled": true,
-      "state": "ok",
-      "last_run": "2026-12-28T01:03:21Z",
-      "duration_ms": 334,
-      "summary": "Saved new snapshot (7 kept)",
-      "changed": true,
-      "error": null,
-      "consecutive_failures": 0,
+      "state": "fail",
+      "last_run": "2026-12-29T02:08:49Z",
+      "duration_ms": 46,
+      "summary": "JobError: HTTP 403",
+      "changed": false,
+      "error": "JobError: HTTP 403",
+      "consecutive_failures": 1,
       "history": [
         {
           "at": "2026-12-15T18:03:20Z",
@@ -410,6 +410,10 @@
         {
           "at": "2026-12-28T01:03:21Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-29T02:08:49Z",
+          "ok": false
         }
       ]
     }
