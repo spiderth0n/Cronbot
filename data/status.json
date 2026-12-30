@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T22:47:21Z",
+  "generated_at": "2026-12-30T03:07:34Z",
   "totals": {
     "total": 4,
     "ok": 3,
@@ -17,17 +17,13 @@
       "every": "15m",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-29T22:47:21Z",
-      "duration_ms": 38,
-      "summary": "HTTP 200 in 38 ms",
+      "last_run": "2026-12-30T03:07:34Z",
+      "duration_ms": 36,
+      "summary": "HTTP 200 in 35 ms",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-24T07:01:52Z",
-          "ok": true
-        },
         {
           "at": "2026-12-24T14:48:17Z",
           "ok": true
@@ -118,6 +114,10 @@
         },
         {
           "at": "2026-12-29T22:47:21Z",
+          "ok": true
+        },
+        {
+          "at": "2026-12-30T03:07:34Z",
           "ok": true
         }
       ]
@@ -130,17 +130,13 @@
       "every": "1h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-29T22:47:21Z",
-      "duration_ms": 20,
+      "last_run": "2026-12-30T03:07:34Z",
+      "duration_ms": 29,
       "summary": "Unchanged: 'Example Domain'",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-24T07:01:52Z",
-          "ok": true
-        },
         {
           "at": "2026-12-24T14:48:17Z",
           "ok": true
@@ -232,6 +228,10 @@
         {
           "at": "2026-12-29T22:47:21Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-30T03:07:34Z",
+          "ok": true
         }
       ]
     },
@@ -243,17 +243,13 @@
       "every": "6h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2026-12-29T17:27:42Z",
-      "duration_ms": 149,
-      "summary": "1 new of 10 items",
-      "changed": true,
+      "last_run": "2026-12-30T03:07:34Z",
+      "duration_ms": 147,
+      "summary": "0 new of 10 items",
+      "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-21T21:01:45Z",
-          "ok": true
-        },
         {
           "at": "2026-12-22T09:32:06Z",
           "ok": true
@@ -345,6 +341,10 @@
         {
           "at": "2026-12-29T17:27:42Z",
           "ok": true
+        },
+        {
+          "at": "2026-12-30T03:07:34Z",
+          "ok": true
         }
       ]
     },
@@ -356,12 +356,12 @@
       "every": "1d",
       "enabled": true,
       "state": "fail",
-      "last_run": "2026-12-29T02:08:49Z",
-      "duration_ms": 46,
+      "last_run": "2026-12-30T03:07:34Z",
+      "duration_ms": 51,
       "summary": "JobError: HTTP 403",
       "changed": false,
       "error": "JobError: HTTP 403",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "history": [
         {
           "at": "2026-12-15T18:03:20Z",
@@ -413,6 +413,10 @@
         },
         {
           "at": "2026-12-29T02:08:49Z",
+          "ok": false
+        },
+        {
+          "at": "2026-12-30T03:07:34Z",
           "ok": false
         }
       ]
