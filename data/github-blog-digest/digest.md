@@ -1,6 +1,6 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-30T03:07:34Z - 0 new of 10_
+_Generated 2026-12-30T10:37:45Z - 0 new of 10_
 
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) (Tue, 29 Dec 2026 16:00:00 +0000)
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) (Mon, 28 Dec 2026 16:00:00 +0000)
