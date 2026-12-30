@@ -1,5 +1,11 @@
 [
   {
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "published": "Wed, 30 Dec 2026 16:00:00 +0000",
+    "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog."
+  },
+  {
     "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
     "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
     "published": "Tue, 29 Dec 2026 16:00:00 +0000",
@@ -52,11 +58,5 @@
     "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
     "published": "Tue, 15 Dec 2026 16:00:00 +0000",
     "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog."
-  },
-  {
-    "title": "Update on the May 2026 GitHub security incident",
-    "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-    "published": "Thu, 10 Dec 2026 22:01:44 +0000",
-    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.\nThe post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog."
   }
 ]
