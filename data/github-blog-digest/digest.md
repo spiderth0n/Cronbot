@@ -1,6 +1,6 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-31T11:43:26Z - 0 new of 10_
+_Generated 2026-12-31T19:01:08Z - 0 new of 10_
 
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) (Wed, 30 Dec 2026 16:00:00 +0000)
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) (Tue, 29 Dec 2026 16:00:00 +0000)
