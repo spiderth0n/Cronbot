@@ -1,8 +1,8 @@
 # Digest: github-blog-digest
 
-_Generated 2026-12-30T18:00:16Z - 1 new of 10_
+_Generated 2026-12-31T03:45:50Z - 0 new of 10_
 
-- **NEW** [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) (Wed, 30 Dec 2026 16:00:00 +0000)
+- [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) (Wed, 30 Dec 2026 16:00:00 +0000)
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) (Tue, 29 Dec 2026 16:00:00 +0000)
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) (Mon, 28 Dec 2026 16:00:00 +0000)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (Tue, 22 Dec 2026 16:00:00 +0000)

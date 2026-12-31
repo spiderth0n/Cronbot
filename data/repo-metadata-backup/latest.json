@@ -1,11 +1,15 @@
 {
   "job": "repo-metadata-backup",
   "type": "backup",
-  "ok": false,
-  "at": "2026-12-30T03:07:34Z",
-  "duration_ms": 51,
-  "summary": "JobError: HTTP 403",
-  "changed": false,
-  "error": "JobError: HTTP 403",
-  "details": {}
+  "ok": true,
+  "at": "2026-12-31T03:45:50Z",
+  "duration_ms": 337,
+  "summary": "Saved new snapshot (7 kept)",
+  "changed": true,
+  "error": null,
+  "details": {
+    "sha256": "a36b986cc556",
+    "snapshots": 7,
+    "bytes": 5764
+  }
 }
