@@ -1,0 +1,24 @@
+name: Integration
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integration:
+    name: integration (jobs.yaml & CLI smoke)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]" || python -m pip install -e . pytest
+      - run: python -m pytest -q
+      - name: Verify jobs.yaml and manifest
+        run: python -c "import json, pathlib; assert pathlib.Path('jobs.yaml').is_file(); m = json.loads(pathlib.Path('replin.manifest.json').read_text()); print('OK:', m.get('name'))"
