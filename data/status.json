@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T15:56:22Z",
+  "generated_at": "2027-01-01T21:54:02Z",
   "totals": {
     "total": 4,
     "ok": 4,
@@ -17,17 +17,13 @@
       "every": "15m",
       "enabled": true,
       "state": "ok",
-      "last_run": "2027-01-01T15:56:22Z",
-      "duration_ms": 42,
-      "summary": "HTTP 200 in 42 ms",
+      "last_run": "2027-01-01T21:54:02Z",
+      "duration_ms": 30,
+      "summary": "HTTP 200 in 29 ms",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-26T16:31:59Z",
-          "ok": true
-        },
         {
           "at": "2026-12-26T20:26:32Z",
           "ok": true
@@ -118,6 +114,10 @@
         },
         {
           "at": "2027-01-01T15:56:22Z",
+          "ok": true
+        },
+        {
+          "at": "2027-01-01T21:54:02Z",
           "ok": true
         }
       ]
@@ -130,17 +130,13 @@
       "every": "1h",
       "enabled": true,
       "state": "ok",
-      "last_run": "2027-01-01T15:56:22Z",
-      "duration_ms": 22,
+      "last_run": "2027-01-01T21:54:02Z",
+      "duration_ms": 17,
       "summary": "Unchanged: 'Example Domain'",
       "changed": false,
       "error": null,
       "consecutive_failures": 0,
       "history": [
-        {
-          "at": "2026-12-26T16:31:59Z",
-          "ok": true
-        },
         {
           "at": "2026-12-26T20:26:32Z",
           "ok": true
@@ -231,6 +227,10 @@
         },
         {
           "at": "2027-01-01T15:56:22Z",
+          "ok": true
+        },
+        {
+          "at": "2027-01-01T21:54:02Z",
           "ok": true
         }
       ]
